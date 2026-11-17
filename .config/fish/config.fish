@@ -29,6 +29,10 @@ if status is-interactive
         zoxide init fish | source
     end
 
+    if command -q agent-sandbox
+        agent-sandbox completion fish | source
+    end
+
     if [ "$TERM_PROGRAM" = vscode ]
         set -gx EDITOR "code -w"
     end
