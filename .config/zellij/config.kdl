@@ -1,1 +1,6 @@
 pane_frame_style "full"
+ui {
+    pane_frames {
+        rounded_corners true
+    }
+}

@@ -5,6 +5,7 @@ alias aws-select-region="export AWS_DEFAULT_REGION=(aws ec2 describe-regions | j
 alias isql="sqlite3 :memory:"
 
 abbr --add k kubectl
+abbr --add lg lazygit
 abbr --add zhome zellij attach -c home
 
 set -U fish_greeting
@@ -17,7 +18,7 @@ set -gx FZF_DEFAULT_COMMAND "rg --files --no-ignore-vcs --hidden --follow"
 
 fish_add_path --global --path --prepend /bin /sbin
 fish_add_path --global --path --append ~/bin ~/.local/bin
-fish_add_path --global --path --append ~/go/bin ~/.cargo/bin ~/.krew/bin ~/.opencode/bin /usr/local/cuda-13.4/bin
+fish_add_path --global --path --append ~/go/bin ~/.cargo/bin ~/.krew/bin ~/.opencode/bin
 
 fish_config theme choose dracula
 
@@ -25,9 +26,9 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     gpgconf --launch gpg-agent
     direnv hook fish | source
-    if command -q zoxide
-        zoxide init fish | source
-    end
+    # if command -q zoxide
+    #     zoxide init fish | source
+    # end
 
     if command -q agent-sandbox
         agent-sandbox completion fish | source
