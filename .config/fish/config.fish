@@ -7,6 +7,7 @@ alias isql="sqlite3 :memory:"
 abbr --add k kubectl
 abbr --add lg lazygit
 abbr --add zhome zellij attach -c home
+abbr --add asb agent-sandbox
 
 set -U fish_greeting
 # set -gx SSH_AUTH_SOCK (gpgconf --list-dirs agent-ssh-socket)

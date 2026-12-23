@@ -4,7 +4,7 @@
 	branch = auto
 
 [merge]
-	tool = vimdiff
+	tool = meld
 	conflictstyle = diff3
 
 [commit]
